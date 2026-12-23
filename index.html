@@ -561,7 +561,16 @@
 
   /* ===== Sponsorship ===== */
   .sponsorship{ background:#fff; scroll-margin-top:80px; overflow-x:clip; }
-  .sponsorship-head{ margin-bottom:44px; padding-inline-start:56px; }
+  .sponsorship-head{
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px;
+    margin-bottom:44px; padding-inline-start:56px;
+  }
+  .sponsorship-price{
+    padding:14px 28px; text-align:center;
+    border:2px solid var(--gold); border-radius:var(--radius);
+  }
+  .sponsorship-price span{ display:block; font-size:14px; font-weight:700; color:var(--ink-soft); }
+  .sponsorship-price strong{ display:block; font-size:30px; font-weight:900; line-height:1.4; color:var(--green-700); white-space:nowrap; }
   .sponsorship-head h2{
     position:relative; width:fit-content; margin:0;
     font-family:'Kufam','Cairo','Tajawal',sans-serif; font-weight:900;
@@ -1012,8 +1021,14 @@
 <section class="sponsorship fade-in" id="sponsorship">
   <div class="container">
     <div class="sponsorship-head">
-      <h2 data-ar="الرعايات" data-en="Sponsorships">الرعايات</h2>
-      <p data-ar="رعاية جائزة المصنع المثالي" data-en="Sponsor the Ideal Factory Award">رعاية جائزة المصنع المثالي</p>
+      <div>
+        <h2 data-ar="الرعايات" data-en="Sponsorships">الرعايات</h2>
+        <p data-ar="رعاية جائزة المصنع المثالي" data-en="Sponsor the Ideal Factory Award">رعاية جائزة المصنع المثالي</p>
+      </div>
+      <div class="sponsorship-price">
+        <span data-ar="قيمة الرعاية" data-en="Sponsorship Value">قيمة الرعاية</span>
+        <strong data-ar="60,000 ريال" data-en="SAR 60,000">60,000 ريال</strong>
+      </div>
     </div>
     <ul class="sponsorship-grid">
       <li class="sponsorship-item">
